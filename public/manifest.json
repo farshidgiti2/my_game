@@ -1,0 +1,26 @@
+{
+  "name": "داستان عشق مدرن: رمانس و زندگی",
+  "short_name": "داستان عشق",
+  "description": "بازی داستانی و رمانتیک شبیه‌ساز زندگی و عشق مدرن با شخصیت‌های جذاب، قرار ملاقات، سیستم چت، سفارشی‌سازی و پایان‌های مختلف به زبان فارسی",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0a1f",
+  "theme_color": "#0c0a1f",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=192&h=192&q=80",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=512&h=512&q=80",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
